@@ -24,7 +24,7 @@ This repository demonstrates a bug in [Structurizr](https://structurizr.com/) wh
 
 ## Screen Recording
 
-<video src="screen_recording.mp4" controls width="600"></video>
+https://github.com/user-attachments/assets/da58a770-098c-4571-b026-4f1483bc5971
 
 ## Project Structure
 

@@ -1,0 +1,12 @@
+# Structurizr
+.structurizr/
+/images/
+
+# Logs
+*.log
+
+# IDE
+.idea/
+
+.env
+

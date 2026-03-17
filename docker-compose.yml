@@ -11,13 +11,8 @@ services:
   structurizr:
     image: structurizr/structurizr:preview    
     container_name: structurizr
-    environment:
-      - STRUCTURIZR_THEMES=/usr/local/structurizr-themes
-      - STRUCTURIZR_WORKSPACE_MAXSIZE=2MB
-      - STRUCTURIZR_AUTOSAVEINTERVAL=0
-      - TZ=America/Regina
     volumes:
-      - ${STRUCTURIZR_WORKSPACE_PATH}:/usr/local/structurizr
+      - .:/usr/local/structurizr
     ports:
       - "8080:8080"
     command: local
